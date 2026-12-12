@@ -1,0 +1,13 @@
+kit/
+kit.tar.gz
+out/
+out2/
+transcripts.tar.gz
+muse-usage.jsonl
+bundle.log
+check.log
+submit.log
+prompt.txt
+prompt-scheduled.txt
+STATE.md
+BUILD-REPORT.md
